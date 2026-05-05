@@ -1,0 +1,27 @@
+@import "../styles/variables";
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  padding: 20px 60px;
+  background: $blue;
+  color: white;
+
+  a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+
+    nav {
+      margin-top: 10px;
+    }
+  }
+}
