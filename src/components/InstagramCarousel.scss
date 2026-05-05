@@ -1,0 +1,90 @@
+.insta-carousel {
+  padding: 80px;
+  text-align: center;
+
+  h3 {
+    margin-bottom: 40px;
+  }
+}
+
+.wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* CARROSSEL */
+.carousel {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 10px;
+
+  /* esconde scrollbar */
+  scrollbar-width: none;
+}
+
+.carousel::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARDS */
+.card {
+  min-width: 250px;
+  height: 250px;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+  position: relative;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+  }
+
+  &:hover img {
+    transform: scale(1.1); // 🔥 zoom
+  }
+
+  /* overlay leve */
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.15);
+    opacity: 0;
+    transition: 0.3s;
+  }
+
+  &:hover::after {
+    opacity: 1;
+  }
+}
+
+/* SETAS */
+.arrow {
+  position: absolute;
+  background: rgba(0,0,0,0.6);
+  color: white;
+  border: none;
+  width: 40px;
+  height: 80px;
+  cursor: pointer;
+  z-index: 10;
+  transition: 0.2s;
+
+  &:hover {
+    background: rgba(0,0,0,0.8);
+  }
+}
+
+.left {
+  left: 0;
+}
+
+.right {
+  right: 0;
+}

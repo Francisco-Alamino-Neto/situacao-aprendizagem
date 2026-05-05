@@ -1,5 +1,9 @@
-import Carousel from "../components/Carousel";
+
 import "./Home.scss";
+import githubIcon from "../assets/svg/github-icon.svg";
+import linkedinIcon from "../assets/svg/linkedin-icon.svg";
+import InstagramCarousel from "../components/InstagramCarousel";
+import Footer from "../components/Footer";
 
 export default function Home() {
   return (
@@ -25,8 +29,8 @@ export default function Home() {
 
       {/* SOCIAL */}
       <section className="social">
-        <div className="social-card linkedin">in</div>
-        <div className="social-card github">GH</div>
+        <div className="social-card linkedin"><img src={linkedinIcon} alt="" /></div>
+        <div className="social-card github"><img src={githubIcon} alt="" /></div>
       </section>
 
       {/* SERVIÇOS */}
@@ -52,7 +56,10 @@ export default function Home() {
         </div>
       </section>
 
-      <Carousel />
+      {/* CARROSSEL */}
+      <InstagramCarousel />
+
+      <Footer />
     </div>
   );
 }

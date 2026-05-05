@@ -13,6 +13,7 @@
   background: linear-gradient(135deg, $blue, $red);
   color: white;
   position: relative;
+  z-index: 1;
 }
 
 .hero-content {

@@ -1,0 +1,73 @@
+@import "../styles/variables";
+
+.footer {
+  background: $blue;
+  color: white;
+  margin-top: 80px;
+}
+
+/* CONTAINER */
+.footer-container {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 40px;
+  padding: 60px 80px;
+}
+
+/* LOGO */
+.footer-brand .logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: bold;
+  margin-bottom: 10px;
+
+  img {
+    width: 32px;
+  }
+}
+
+.footer-brand p {
+  opacity: 0.8;
+}
+
+/* LINKS */
+.footer-links,
+.footer-contact,
+.footer-social {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer h4 {
+  margin-bottom: 10px;
+  color: $yellow;
+}
+
+/* LINKS */
+.footer a {
+  color: white;
+  text-decoration: none;
+  opacity: 0.9;
+
+  &:hover {
+    opacity: 1;
+    text-decoration: underline;
+  }
+}
+
+/* BOTTOM */
+.footer-bottom {
+  text-align: center;
+  padding: 20px;
+  background: rgba(0,0,0,0.2);
+  font-size: 14px;
+}
+
+@media (max-width: 900px) {
+  .footer-container {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
