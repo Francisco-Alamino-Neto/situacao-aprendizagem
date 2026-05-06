@@ -1,7 +1,9 @@
-@import "../styles/variables";
+@import "../styles/variables.scss";
 
 .home {
   overflow-x: hidden;
+  background: var(--bg);
+  min-height: 100vh;
 }
 
 /* HERO */
@@ -10,8 +12,10 @@
   align-items: center;
   justify-content: space-between;
   padding: 120px 80px;
-  background: linear-gradient(135deg, $blue, $red);
-  color: white;
+
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: var(--text);
+
   position: relative;
   z-index: 1;
 }
@@ -24,7 +28,7 @@
     line-height: 1.2;
 
     span {
-      color: $yellow;
+      color: var(--accent);
     }
   }
 
@@ -35,8 +39,9 @@
 
   button {
     margin-top: 30px;
-    background: $yellow;
-    color: black;
+    background: var(--accent);
+    color: var(--bg);
+
     padding: 14px 28px;
     border-radius: 10px;
     border: none;
@@ -54,7 +59,8 @@
 .hero-visual {
   width: 400px;
   height: 400px;
-  background: $red;
+
+  background: var(--secondary);
   border-radius: 50%;
   opacity: 0.4;
 }
@@ -70,20 +76,24 @@
   width: 120px;
   height: 120px;
   border-radius: 20px;
+
   display: flex;
   align-items: center;
   justify-content: center;
+
   font-size: 32px;
   font-weight: bold;
-  color: white;
+
+  color: var(--text);
 }
 
 .linkedin {
-  background: $blue;
+  background: var(--primary);
 }
 
 .github {
-  background: $black;
+  background: var(--card-bg);
+  border: 1px solid var(--border);
 }
 
 /* SERVIÇOS */
@@ -95,9 +105,13 @@
 }
 
 .card {
-  background: white;
+  background: var(--card-bg);
+  color: var(--text);
   padding: 30px;
   border-radius: 16px;
+
+  border: 1px solid var(--border);
+
   box-shadow: 0 5px 15px rgba(0,0,0,0.05);
 
   h3 {

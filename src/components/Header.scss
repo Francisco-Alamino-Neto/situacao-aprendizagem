@@ -1,12 +1,13 @@
-@import "../styles/variables";
+@import "../styles/variables.scss";
 
 .header {
   display: flex;
   justify-content: space-between;
   align-items: center;
   padding: 16px 60px;
-  background: $blue;
-  color: white;
+
+  background: var(--primary);
+  color: var(--text);
 
   position: relative;
   z-index: 1000;
@@ -39,7 +40,7 @@ nav {
   gap: 24px;
 
   a {
-    color: white;
+    color: var(--text);
     text-decoration: none;
     font-size: 14px;
     opacity: 0.9;
@@ -50,31 +51,27 @@ nav {
   }
 }
 
-/* CONTROLS (bandeira + sol) */
+/* CONTROLS */
 .controls {
   display: flex;
   align-items: center;
   gap: 12px;
 }
 
+/* BANDEIRA */
 .controls img {
   width: 22px;
   border-radius: 2px;
 }
 
+/* DIVIDER */
 .divider {
   width: 1px;
   height: 20px;
-  background: rgba(255, 255, 255, 0.4);
+  background: var(--border);
 }
 
-.controls {
-  display: flex;
-  align-items: center;
-  gap: 12px;
-}
-
-/* dropdown */
+/* DROPDOWN */
 .lang {
   position: relative;
   cursor: pointer;
@@ -90,19 +87,26 @@ nav {
   top: 35px;
   right: 0;
   z-index: 2000;
-  background: white;
+
+  background: var(--card-bg);
+  border: 1px solid var(--border);
   border-radius: 8px;
+
   padding: 8px;
   display: flex;
   flex-direction: column;
   gap: 8px;
-  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
-}
 
-.divider {
-  width: 1px;
-  height: 20px;
-  background: rgba(255, 255, 255, 0.4);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+  img {
+    width: 24px;
+    cursor: pointer;
+
+    &:hover {
+      transform: scale(1.1);
+    }
+  }
 }
 
 @media (max-width: 900px) {

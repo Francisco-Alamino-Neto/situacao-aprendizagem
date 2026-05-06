@@ -1,8 +1,8 @@
-@import "../styles/variables";
+@import "../styles/variables.scss";
 
 .footer {
-  background: $blue;
-  color: white;
+  background: var(--primary);
+  color: var(--text);
   margin-top: 80px;
 }
 
@@ -31,7 +31,7 @@
   opacity: 0.8;
 }
 
-/* LINKS */
+/* SEÇÕES */
 .footer-links,
 .footer-contact,
 .footer-social {
@@ -40,14 +40,15 @@
   gap: 10px;
 }
 
+/* TÍTULOS */
 .footer h4 {
   margin-bottom: 10px;
-  color: $yellow;
+  color: var(--accent);
 }
 
 /* LINKS */
 .footer a {
-  color: white;
+  color: var(--text);
   text-decoration: none;
   opacity: 0.9;
 
@@ -61,7 +62,8 @@
 .footer-bottom {
   text-align: center;
   padding: 20px;
-  background: rgba(0,0,0,0.2);
+  background: var(--card-bg);
+  border-top: 1px solid var(--border);
   font-size: 14px;
 }
 

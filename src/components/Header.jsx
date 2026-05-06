@@ -8,7 +8,7 @@ import moonIcon from "../assets/svg/moon-icon.svg";
 const flags = {
   br: "https://flagcdn.com/w40/br.png",
   en: "https://flagcdn.com/w40/gb.png",
-  es: "https://flagcdn.com/w40/es.png"
+  es: "https://flagcdn.com/w40/es.png",
 };
 
 import "./Header.scss";
@@ -48,14 +48,12 @@ export default function Header() {
 
   return (
     <header className="header">
-
       <div className="logo">
         <img className="logo-icon" src={logoIcon} />
         <span>SuporteDeDomingo</span>
       </div>
 
       <div className="right">
-
         <nav>
           <Link to="/">Home</Link>
           <Link to="/servicos">Serviços</Link>
@@ -64,12 +62,8 @@ export default function Header() {
         </nav>
 
         <div className="controls">
-
           <div className="lang">
-            <img
-              src={flags[lang]}
-              onClick={() => setOpen(!open)}
-            />
+            <img src={flags[lang]} onClick={() => setOpen(!open)} />
 
             {open && (
               <div className="dropdown">
@@ -83,13 +77,12 @@ export default function Header() {
           <div className="divider" />
 
           <img
-            src={sunIcon}
+            src={dark ? moonIcon : sunIcon}
             width={20}
             onClick={toggleTheme}
             style={{ cursor: "pointer" }}
           />
         </div>
-
       </div>
     </header>
   );

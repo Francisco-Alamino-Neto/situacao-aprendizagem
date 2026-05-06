@@ -1,5 +1,24 @@
-$blue: #2E5BBA;
-$red: #C8102E;
-$yellow: #FCD116;
-$black: #0B0B0B;
-$white: #FFFFFF;
+:root {
+  --bg: #ffffff;
+  --text: #111111;
+
+  --primary: #2B76E6;
+  --secondary: #E63946;
+  --accent: #F4C430;
+
+  --card-bg: #ffffff;
+  --border: #e5e7eb;
+}
+
+/* 🌙 DARK MODE */
+body.dark {
+  --bg: #0B0B0B;
+  --text: #f1f1f1;
+
+  --primary: #1f3b73;
+  --secondary: #7a1f2b;
+  --accent: #d4a017;
+
+  --card-bg: #111;
+  --border: #333;
+}
